@@ -60,7 +60,8 @@ void SDLUtil::ApplySurface(int x, int y, SDL_Surface * source, SDL_Surface * des
 ###### [Summary](#summary3)
 
 * All comments, without exception, will have `//` in the beginning of line and 1 clear space before the text.  
-* On methods and functions, need exist a sequence of comments with informacion about function, before declaration of that. The description needs to have a explication for what this method is needed. Caso as funções tenham atributos ou parâmentros, é necessário a descrição juntamente com o cabeçalho.
+* On methods and functions, need exist a sequence of comments with informacion about function, before declaration of that. The description needs to have a explication for what this method is needed. Caso as funções tenham atributos ou parâmentros, é necessário a descrição juntamente com o cabeçalho. Quando desejado, é possível informar uma observação junto ao cabeçalho da função. 
+* É necessário o comentário de "nada à fazer" em elses sem ações.  
 
 **Example:**  
 ```c++
@@ -77,18 +78,33 @@ typedef struct playingS {
 	sound_p sound;  
 	Uint32 position;  
 } playingT, * playingP;`  
-```
+```  
 ```c++
 // -------------------------------------------------------------  
 // Function: ClearPlayingSounds  
 // Description: Removes all currently playing sounds.  
+// Return: void
 // -------------------------------------------------------------  
 void ClearPlayingSounds() {  
 	for (int i = 0; i < MAX_PLAYING_SOUNDS; i++) {  
 		playing[i].active = 0;  
 	}  
 }
-```
+```  
+```c++
+// -------------------------------------------------------------  
+// Function: ClearPlayingSounds  
+// Description: Destructor of class Level.  
+// Return: void
+// -------------------------------------------------------------  
+Level::~Level() {
+    if(level != NULL) {
+        SDL_FreeSurface(level);
+    } else {
+    	// Nothing to do
+    }
+}
+```  
 
 <a name="head4"></a>
 ### 3. ATTRIBUTES:
@@ -99,6 +115,7 @@ void ClearPlayingSounds() {
 * The simbol `*` use for pointer, is obligatory need blank spaces around.  
 * If necessary the inicialization of attributes, are allowed the inicialization with creation of attribute.  
 * The atribution of attribute by values, will not be done in the creation of the same.    
+* Não é obrigatória a declaração da variável junto ao início da função.
 
 **Example:**  
 ```c++
