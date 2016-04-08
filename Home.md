@@ -50,7 +50,7 @@ if (moveDirection % 2 == 0 && movesLeft > 0) {
 }  
 ```
 ```c++
-void SDLUtil::ApplySurface(int x, int y, SDL_Surface *source, SDL_Surface *destination, SDL_Rect *clip) {  
+void SDLUtil::ApplySurface(int x, int y, SDL_Surface * source, SDL_Surface * destination, SDL_Rect * clip) {  
 	...  
 }  
 ```
@@ -60,12 +60,12 @@ void SDLUtil::ApplySurface(int x, int y, SDL_Surface *source, SDL_Surface *desti
 ###### [Summary](#summary3)
 
 * All comments, without exception, will have `//` in the beginning of line and 1 clear space before the text.  
-* On methods and functions, need exist a sequence of comments with informacion about function, before declaration of that.  
+* On methods and functions, need exist a sequence of comments with informacion about function, before declaration of that. The description needs to have a explication for what this method is needed. Caso as funções tenham atributos ou parâmentros, é necessário a descrição juntamente com o cabeçalho.
 
 **Example:**  
 ```c++
 // -------------------------------------------------------------  
-// 	Struct: playing_s -> playing_t, *playing_p  
+// 	Struct: playingS -> playingT, * playingP  
 //	Description: Structure for a currently playing sound.  
 // 	Atributes:  
 //		int active;  		if this sound should be played  
@@ -76,14 +76,12 @@ typedef struct playingS {
 	int active;  
 	sound_p sound;  
 	Uint32 position;  
-} playingT, *playingP;`  
+} playingT, * playingP;`  
 ```
 ```c++
 // -------------------------------------------------------------  
 // Function: ClearPlayingSounds  
 // Description: Removes all currently playing sounds.  
-// Parameters: void  
-// Return: void  
 // -------------------------------------------------------------  
 void ClearPlayingSounds() {  
 	for (int i = 0; i < MAX_PLAYING_SOUNDS; i++) {  
@@ -98,7 +96,7 @@ void ClearPlayingSounds() {
 
 * The name of the attributes will be using default camelCase and the first letter is lower  
 * The name of constants or "define", will composed with all letters in upper case and will be separeted by `_` between words.   
-* The simbol `*` use for pointer, is obligatory and will be together with the name of attributes without blank spaces.  
+* The simbol `*` use for pointer, is obligatory need blank spaces around.  
 * If necessary the inicialization of attributes, are allowed the inicialization with creation of attribute.  
 * The atribution of attribute by values, will not be done in the creation of the same.    
 
@@ -107,7 +105,7 @@ void ClearPlayingSounds() {
 Game game;
 ```
 ```c++
-SDL_Surface *loadedImage = NULL;
+SDL_Surface * loadedImage = NULL;
 loadedImage = IMG_Load(filename.c_str());
 ```
 ```c++
@@ -143,10 +141,11 @@ class OptionsScreen : public GameObject {
 ###### [Summary](#summary6)
 
 * The name of the methods will be using defalut CamelCase and the first letter is upper for constructors and destructors, and default camelCase with first letter lower for others methods and functions.  
+* All the function need to have a comments before declaration.
 
 **Example:**  
 ```c++
-void DrawSelf(SDL_Surface *surface);
+void DrawSelf(SDL_Surface * surface);
 ```
 ```c++
 void load(const string &name);
