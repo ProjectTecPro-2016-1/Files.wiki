@@ -8,4 +8,12 @@
 Jack The Janitor is a puzzle game where the player controls Jack, a school's janitor who must organize the school's warehouse. Jack can push boxes to the left or right and jump boxes.
 	
 Jack The Janitor -> [link repository original GITHUB](https://github.com/fgagamedev/jtj)  
-Engine IJE -> [link repository original GITHUB](https://github.com/fgagamedev/IJE)
+Engine IJE -> [link repository original GITHUB](https://github.com/fgagamedev/IJE)    
+
+
+
+### STYLESSHEET:
+[This link to STYLESSHEET of project](https://github.com/ProjectTecPro-2016-1/Files/wiki/Stylessheet)  
+
+### DESCRIPTION CLASSES:
+[This link to DESCRIPTION CLASSES of project](https://github.com/ProjectTecPro-2016-1/Files/wiki/Classes)  
