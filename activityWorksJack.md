@@ -13,13 +13,13 @@
 	Enemy.md -> Guilherme -> OK -> Cecília (Translate) -> OK  
 	Game.md -> Guilherme -> OK -> Carol (Translate) ->  
 	GameObject.md ->  
-	GameOverScreen.md ->  
-	InitScreen.md ->  
+	GameOverScreen.md -> Carol -> OK -> Carol (Translate) -> OK
+	InitScreen.md -> Carol -> OK -> Carol (Translate) -> OK
 	Jack.md ->  
 	Label.md ->  
 	Level.md ->  
-	OptionsScreen.md ->  
-	PauseScreen.md ->  
+	OptionsScreen.md -> Carol -> OK -> Carol (Translate) -> OK  
+	PauseScreen.md -> Carol -> OK -> Carol (Translate) -> OK 
 	RawImage.md ->  
 	Resource.md -> Guilherme -> OK  
 	ResoucesManager.md -> Guilherme -> OK  
