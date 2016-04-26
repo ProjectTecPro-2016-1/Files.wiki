@@ -1,3 +1,0 @@
-# _JACK THE JANITOR_ and _ENGINE_ - WIKI
-
-### CLASSES:

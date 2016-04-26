@@ -10,7 +10,7 @@
 <a name="summary8"></a>
 <a name="summary9"></a>
 <a name="summary10"></a>
-## STYLESSHEET
+## STYLESSHEET JACK THE JANITOR
 ### SUMARY
 1. [Indentation and Spacing](#headIdentation)
 2. [Blank Lines](#headBlankLines)
@@ -62,7 +62,8 @@ for (int i = 0; i < MAX_PLAYING_SOUNDS; i++) {
 
 **Examples:**
 ```c++
-void SDLUtil::applySurface(int x, int y, SDL_Surface * source, SDL_Surface * destination, SDL_Rect * clip) {  
+void SDLUtil::applySurface(int x, int y, SDL_Surface * source, 
+						   SDL_Surface * destination, SDL_Rect * clip) {  
 	...  
 }
 ```  
@@ -172,14 +173,15 @@ for (int i = jackPosX; i >= 0; i--) {
 
 **Examples:**
 ```c++
-SDL_Surface * boxMessage;		// Is the surface that contains a "box message" about the 
-								// game at the time. 
+SDL_Surface * boxMessage;		// Is the surface that contains a "box message" 
+								// about the game at the time. 
 ```  
 ```c++
 SDL_Surface * gameOverScreen;		// Keeps the image that loaded.
 ```  
 ```c++
-static const int LEVEL_WIDTH = 854;		// Size of width screen that will show the image level, in pixels.
+static const int LEVEL_WIDTH = 854;		// Size of width screen that will show the 
+										// image level, in pixels.
 ```  
 
 * The comment "// Nothing to do" is required in "else" without actions.  
@@ -214,7 +216,8 @@ for (unsigned int i = 0; i < level->boxes.size(); i++) {
 ```c++
 // -------------------------------------------------------------  
 // 	Class: PauseScreen
-//	Description: Controls whats is displayed on the screen for the player when the game is paused.
+//	Description: Controls whats is displayed on the screen for the player 
+//				 when the game is paused.
 // -------------------------------------------------------------  
 class PauseScreen : public GameObject {
 	...
@@ -229,7 +232,8 @@ class PauseScreen : public GameObject {
 ```c++
 // -------------------------------------------------------------
 // Function: Jack()
-// Description: Jack class builder where the initializations of the variables happen.
+// Description: Jack class builder where the initializations of the variables 
+// 				happen.
 // Parameters:
 //		string filename;	Name of the file from which will be loaded Jack's image.
 // Return: void
@@ -359,8 +363,8 @@ void load(const string & name) {
 
 **Examples:**
 ```c++
-static void applySurface(int x, int y, SDL_Surface * source, SDL_Surface * destination,
-                         SDL_Rect * clip = NULL) {
+static void applySurface(int x, int y, SDL_Surface * source, 
+						 SDL_Surface * destination, SDL_Rect * clip = NULL) {
     ...
 }
 ```  
@@ -369,11 +373,11 @@ static void applySurface(int x, int y, SDL_Surface * source, SDL_Surface * desti
 ### 8. ASSERTS:
 ###### [Summary](#summary8)
 
-* As assertivas serão usadas em funções onde existem chamadas para os métodos da biblioteca SDL,
- que contenham retorno e que podem prejudicar a experiência do jogador durante a execução do Jack the Janitor.  
-* Para o uso nas chamadas de SDL, será criado uma variável do tipo do retorno do método e com nome
- diferente do padrão utilizado no sistema. Se derá da forma `result_SDL_Function` com inicialização necessária.  
-* Em casos excepcionais será possível utilizar outras variáveis, porém é necessário ser variável. Como mostra no último exemplo.  
+* The asserts will used in function when exist calls to SDL library that have some return, and the
+fail of this methods can harm a execution of the game.  
+* In calls to SDL librarys, will be create variables with the same type of return method, and the
+name of them will be given by `result_SDL_Function` and with startup required.  
+* In cases exceptional, can use other variables for prevend redundancy of informations.  
 
 **Examples:**
 ```c++
@@ -386,16 +390,19 @@ int result_SDL_BlitSurface = SDL_BlitSurface(source, clip, destination, &offset)
 assert(result_SDL_BlitSurface >= 0 && "Error performing the blit");
 ```  
 ```c++
-this->screen = SDL_SetVideoMode(SCREEN_WIDTH, SCREEN_HEIGHT, SCREEN_BPP, SDL_HWSURFACE | SDL_DOUBLEBUF);
-assert(this->screen != NULL && "Problem to set a video mode. Can't show the screen of the game.");
+this->screen = SDL_SetVideoMode(SCREEN_WIDTH, SCREEN_HEIGHT, SCREEN_BPP, 
+								SDL_HWSURFACE | SDL_DOUBLEBUF);
+assert(this->screen != NULL && "Problem to set a video mode. Can't show the 
+								screen of the game.");
 ```  
 
 <a name="headExceptions"></a>
 ### 9. EXCEPTIONS:
 ###### [Summary](#summary9)
 
-* Funções que geram exceções, deverão ter em sua declaração o `throw` incluso e o tipo de exceção que pode ocorrer.  
-* A preferência será por tratar a exceção no momento em que a função que gera a exceção foi chamada.  
+* Methods that generate exceptions, needed to have in your declaration the syntax `throw` and 
+the type of exception.  
+* The preference will be by process the exception at the moment that the function throw de exception.  
 
 **Example:**
 ```c++
@@ -404,8 +411,9 @@ void drawSelf(SDL_Surface * surface) throw (Exception) {
 }
 ```  
 
-* O tratamento da exceção será dada da maneira mostrada no exemplo abaixo.  
-* Será obrigatório o uso do `cerr` ao invés do `cout`, utilizando o padrão da biblioteca std do c++ para outputs de erro.
+* The usage of exceptions will do by the below example.  
+* It's necessary to use `cerr` instead of `cout`, following the standart std library of c++ for 
+errors outputs.  
 
 **Example:**
 ```c++
@@ -421,7 +429,7 @@ try {
 ### 10. LOGS:
 ###### [Summary](#summary10)
 
-* Será utilizado a saída padrão da biblioteca std `clog`, destinada a saídas de log no console.  
+* It will be used the standard std library with `clog`, intended to output logs in console.  
 
 **Example:**
 ```c++
