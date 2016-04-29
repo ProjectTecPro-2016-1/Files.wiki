@@ -72,7 +72,7 @@ Timer 			-> Cafeina -> OK
 
 ### Comments, code self-explanatory and API:  
 
-Box 			->  Cafeina -> OK
+Box 			->  Cafeina -> OK  
 Enemy 			->  
 Game 			-> Guilherme -> 30%  
 GameObject 		->  
