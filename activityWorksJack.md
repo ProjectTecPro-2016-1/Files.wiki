@@ -9,22 +9,22 @@ OK
 
 ### Attributes and function list:  
 
-Box			-> Guilherme -> OK -> Cecília (Translate) -> OK  
+Box				-> Guilherme -> OK -> Cecília (Translate) -> OK  
 Enemy 			-> Guilherme -> OK -> Cecília (Translate) -> OK  
-Game 			-> Guilherme -> OK -> Carol (Translate) ->  
+Game 			-> Guilherme -> OK -> Carol (Translate) -> OK  
 GameObject 		-> Cafeina -> OK  
-GameOverScreen 		-> Carol -> OK  
+GameOverScreen 	-> Carol -> OK  
 InitScreen 		-> Carol -> OK  
 Jack 			-> Cafeina -> OK  
 Label 			-> Cecilia -> OK  
 Level 			-> Cecilia -> OK  
-OptionsScreen 		-> Carol -> OK  
-PauseScreen 		-> Carol -> OK  
+OptionsScreen 	-> Carol -> OK  
+PauseScreen 	-> Carol -> OK  
 RawImage 		-> Cecilia -> OK  
 Resource 		-> Guilherme -> OK -> Cafeina (Translate) -> OK  
-ResoucesManager 	-> Guilherme -> OK -> Cafeina (Translate) -> OK  
+ResoucesManager -> Guilherme -> OK -> Cafeina (Translate) -> OK  
 SDLUtil 		-> Cafeina -> OK  
-ScoreScreen 		-> Guilherme -> OK  
+ScoreScreen 	-> Guilherme -> OK  
 Timer 			-> Guilherme -> OK -> Cafeina (Translate) -> OK  
 
 
@@ -34,18 +34,18 @@ Box 			-> Cafeina -> OK
 Enemy 			-> Cafeina -> OK  
 Game 			-> Guilherme -> OK  
 GameObject 		-> Cafeina -> OK  
-GameOverScreen 		->  
+GameOverScreen 	->  
 InitScreen 		->  
 Jack 			-> Cafeina -> OK  
 Label 			->  
 Level 			->  
-OptionsScreen 		->  
-PauseScreen 		->  
+OptionsScreen 	->  
+PauseScreen 	->  
 RawImage 		->  
 Resource 		-> Cafeina -> OK  
-ResoucesManager 	-> Cafeina -> OK  
+ResoucesManager -> Cafeina -> OK  
 SDLUtil 		-> Cafeina -> OK  
-ScoreScreen 		->  
+ScoreScreen 	->  
 Timer 			-> Cafeina -> OK  
 
 
@@ -55,18 +55,18 @@ Box 			-> Cafeina -> OK -> Cecilia (Default behavior) -> OK
 Enemy 			-> Cafeina -> OK -> Cecilia (Default behavior) -> OK  
 Game 			-> Guilherme -> OK  
 GameObject 		-> Cafeina -> OK -> Cecilia (Default behavior) -> OK  
-GameOverScreen 		->  
+GameOverScreen 	->  
 InitScreen 		->  
 Jack 			-> Cafeina -> OK  
 Label 			-> Cecilia (Default behavior) -> OK  
 Level 			-> Cecilia (Default behavior) -> OK  
-OptionsScreen 		->  
-PauseScreen 		->  
+OptionsScreen 	->  
+PauseScreen 	->  
 RawImage 		-> Cecilia (Default behavior) -> OK  
 Resource 		-> Cafeina -> OK  
-ResoucesManager 	-> Cafeina -> OK -> Cecilia (Default behavior) -> OK  
+ResoucesManager -> Cafeina -> OK -> Cecilia (Default behavior) -> OK  
 SDLUtil 		-> Cafeina -> OK -> Cecilia (Default behavior) -> OK  
-ScoreScreen 		->  
+ScoreScreen 	->  
 Timer 			-> Cafeina -> OK  
 
 
@@ -74,18 +74,18 @@ Timer 			-> Cafeina -> OK
 
 Box 			->  
 Enemy 			->  
-Game 			-> Guilherme -> OK  
+Game 			-> Guilherme -> 30%  
 GameObject 		->  
-GameOverScreen 		->  
+GameOverScreen 	->  
 InitScreen 		->  
 Jack 			->  
 Label 			->  
 Level 			->  
-OptionsScreen 		->  
-PauseScreen 		->  
+OptionsScreen 	->  
+PauseScreen 	->  
 RawImage 		->  
 Resource 		->  
-ResoucesManager 	->  
+ResoucesManager ->  
 SDLUtil 		->  
-ScoreScreen 		->  
+ScoreScreen 	->  
 Timer 			->  
