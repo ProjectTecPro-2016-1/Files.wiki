@@ -34,18 +34,18 @@ Box 			-> Cafeina -> OK
 Enemy 			-> Cafeina -> OK  
 Game 			-> Guilherme -> OK  
 GameObject 		-> Cafeina -> OK  
-GameOverScreen 	->  
-InitScreen 		->  
+GameOverScreen 	-> Carol -> OK  
+InitScreen 		-> Carol -> OK   
 Jack 			-> Cafeina -> OK  
 Label 			->  
 Level 			->  
-OptionsScreen 	->  
-PauseScreen 	->  
+OptionsScreen 	-> Carol -> OK   
+PauseScreen 	-> Carol -> OK  
 RawImage 		->  
 Resource 		-> Cafeina -> OK  
 ResoucesManager -> Cafeina -> OK  
 SDLUtil 		-> Cafeina -> OK  
-ScoreScreen 	->  
+ScoreScreen 	-> Carol -> OK   
 Timer 			-> Cafeina -> OK  
 
 
@@ -55,18 +55,18 @@ Box 			-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
 Enemy 			-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
 Game 			-> Guilherme -> OK
 GameObject 		-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
-GameOverScreen 	->  
-InitScreen 		->  
+GameOverScreen 	-> Carol (Default behavior) -> OK
+InitScreen 		-> Carol (Default behavior) -> OK 
 Jack 			-> Cafeina -> OK  
 Label 			-> Cecilia (Default behavior) -> OK  
 Level 			-> Cecilia (Default behavior) -> OK  
-OptionsScreen 	->  
-PauseScreen 	->  
+OptionsScreen 	-> Carol (Default behavior) -> OK
+PauseScreen 	-> Carol (Default behavior) -> OK 
 RawImage 		-> Cecilia (Default behavior) -> OK  
 Resource 		-> Cafeina -> OK  
 ResoucesManager	-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
 SDLUtil.md 		-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
-ScoreScreen 	->  
+ScoreScreen 	-> Carol (Default behavior) -> OK
 Timer 			-> Cafeina -> OK  
 
 
