@@ -51,10 +51,10 @@
 
 ### Descomplication and Default behavior:  
 
-	Box.md 			-> Cafeina -> OK -> Cecilia (Default behavior) -> OK
-	Enemy.md 		-> Cafeina -> OK -> Cecilia (Default behavior) -> OK
+	Box.md 			-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
+	Enemy.md 		-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
 	Game.md 		-> Guilherme -> OK
-	GameObject.md 		Cafeina -> OK -> Cecilia (Default behavior) -> OK
+	GameObject.md 		Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
 	GameOverScreen.md 	->
 	InitScreen.md 		->
 	Jack.md 		-> Cafeina -> OK
@@ -64,15 +64,15 @@
 	PauseScreen.md 		->
 	RawImage.md 		-> Cecilia (Default behavior) -> OK
 	Resource.md 		-> Cafeina -> OK
-	ResoucesManager.md 	-> Cafeina -> OK -> Cecilia (Default behavior) -> OK
-	SDLUtil.md 		-> Cafeina -> OK -> Cecilia (Default behavior) -> OK
+	ResoucesManager.md 	-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
+	SDLUtil.md 		-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
 	ScoreScreen.md 		->
 	Timer.md 		-> Cafeina -> OK
 
 
 ### Comments, code self-explanatory and API:  
 
-	Box.md 			-> 
+	Box.md 			->
 	Enemy.md 		->
 	Game.md 		-> Guilherme -> OK
 	GameObject.md 		->
