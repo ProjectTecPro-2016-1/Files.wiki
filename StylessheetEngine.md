@@ -34,12 +34,7 @@
 
 **Example:**
 ```c++
-if (moveDirection % 2 == 0 && movesLeft > 0) {  
-	frame++;  
-	if (frame > 3) {  
-		frame = 1;  
-	}  
-}  
+x = (object->w() - m_box.w()) / 2 + object->x();
 ```  
 
 * Before `{` and after `}` are obligatory a addiction of 1 space.  
@@ -48,13 +43,14 @@ if (moveDirection % 2 == 0 && movesLeft > 0) {
 
 **Examples:**
 ```c++
-if (enemy != NULL) {  
-	...  
+if (m_mix_music != nullptr) {
+    Mix_FreeMusic(m_mix_music);
 }
 ```  
 ```c++
-for (int i = 0; i < MAX_PLAYING_SOUNDS; i++) {
-	playing[i].active = 0;
+while (times_to_close > 0) {
+    Mix_CloseAudio();
+    times_to_close--;
 }
 ```  
 
@@ -62,13 +58,12 @@ for (int i = 0; i < MAX_PLAYING_SOUNDS; i++) {
 
 **Examples:**
 ```c++
-void SDLUtil::applySurface(int x, int y, SDL_Surface * source, 
-						   SDL_Surface * destination, SDL_Rect * clip) {  
-	...  
+void draw(double x, double y) {
+	...
 }
 ```  
 ```c++
-bool isGameFinished() {
+double w() const {
 	...
 }
 ```  
@@ -81,12 +76,12 @@ bool isGameFinished() {
 
 **Example:**
 ```c++
-void setPosition(int x, int y) {
-	...
+double w() const {
+    ...
 }
 
-int getSpeed() {
-	...
+double h() const {
+    ...
 }
 ```  
 
@@ -94,34 +89,22 @@ int getSpeed() {
 
 **Examples:**
 ```c++
-#include "SDL/SDL_ttf.h"
-#include "scorescreen.h"
-#include <stdio.h>
+#ifndef AUDIOMANAGER_H
+#define AUDIOMANAGER_H
 
-#define MAX_PLAYING_SOUNDS 10
-```  
-```c++
-#ifndef GAME_H_
-#define GAME_H_
-
-#include <sdlutil.h>
-#include <SDL/SDL.h>
+#include <string>
 ```  
 
 * After blocks with defined action is needed a blank space.  
 
 **Example:**
 ```c++
-void Game::shutdown() {
-    SDL_LockAudio();
-    free(initScreenSound.samples);
-    free(level1Sound.samples);
-    free(level2Sound.samples);
-    free(level3Sound.samples);
-    SDL_UnlockAudio();
+void Canvas::clear(const Color& color) {
+    if (color != m_color) {
+        set_color(color);
+    }
 
-    closeGUI();
-    return;
+    SDL_RenderClear(m_renderer);
 }
 ```  
 
@@ -129,27 +112,27 @@ void Game::shutdown() {
 
 **Example:**
 ```c++
-bool quitGame;
-bool gameWon;
+Canvas * canvas;
 
-int linesDeleted;
-int maxLevelLines;
-int actualLevel;
+Camera * camera;
+
+AudioManagerMusic * music;
+AudioManagerSfx * sfx;
+
+string m_settings_path;
 ```  
 
 * Is needed a blank space after declaration of methods and functions with different types and functional similarities on '.h' file.  
 
 **Example:**
 ```c++
-void initGUI();
-void closeGUI();
+Point center() const;
 
-void pausingLevel();
-void pauseScreenDraw();
-void pauseScreenLoop();
+double radius() const;
 
-bool isGameFinished();
-bool isLevelFinished();
+void set_center(const Point & center);
+void set_radius(double radius);
+void set(const Point & center, double radius);
 ```  
 
 <a name="headComments"></a>
@@ -161,8 +144,8 @@ bool isLevelFinished();
 
 **Example:**
 ```c++
-// Looking for the first box before Jack
-for (int i = jackPosX; i >= 0; i--) {
+// Looking for sounds that playing
+for (int i = SOUND_ACTIVITY; i >= 0; i--) {
 	...
 }
 ```  
@@ -188,8 +171,8 @@ static const int LEVEL_WIDTH = 854;		// Size of width screen that will show the
 
 **Example:**
 ```c++
-if (level != NULL) {
-	SDL_FreeSurface(level);
+if (m_texture) {
+    SDL_DestroyTexture(m_texture);
 } else {
 	// Nothing to do
 }
@@ -293,7 +276,7 @@ int boxMobileBeforeJack;
 
 **Examples:**
 ```c++
-#define SCORESCREEN_H
+#define SOUND_ACTIVITY
 ```  
 ```c++
 static const int SCORE_X_OFFSET = 506;
