@@ -365,18 +365,12 @@ name of them will be given by `result_SDL_Function` and with startup required.
 **Examples:**
 ```c++
 int result_SDL_Init = 0;
-result_SDL_Init = SDL_Init(SDL_INIT_EVERYTHING);
+result_SDL_Init = SDL_Init(SDL_INIT_VIDEO);
 assert(result_SDL_Init >= 0 && "Problem to init SDL. Impossible play the game.");
 ```  
 ```c++
-int result_SDL_BlitSurface = SDL_BlitSurface(source, clip, destination, &offset);
-assert(result_SDL_BlitSurface >= 0 && "Error performing the blit");
-```  
-```c++
-this->screen = SDL_SetVideoMode(SCREEN_WIDTH, SCREEN_HEIGHT, SCREEN_BPP, 
-								SDL_HWSURFACE | SDL_DOUBLEBUF);
-assert(this->screen != NULL && "Problem to set a video mode. Can't show the 
-								screen of the game.");
+assert(percent >= 0   && "Percent of sound must be >= 0");
+assert(percent <= 100 && "Percent of sound must be <= 100");
 ```  
 
 <a name="headExceptions"></a>
@@ -389,7 +383,7 @@ the type of exception.
 
 **Example:**
 ```c++
-void drawSelf(SDL_Surface * surface) throw (Exception) {
+SoundEffect * SoundEffect::from_file(const string& path) throw (Exception) {
 	...
 }
 ```  
@@ -401,9 +395,10 @@ errors outputs.
 **Example:**
 ```c++
 try {
-	score->drawSelf(this->screen);
+	from_file('ex.wav');
 } catch (Exception error) {
-	cerr << error.message() << endl;
+	ceer << "Failed to play sound effect for any channel (" << k_played_channel <<
+			"). " << Mix_GetError() << endl;
 }
 
 ```  
@@ -416,5 +411,5 @@ try {
 
 **Example:**
 ```c++
-clog << "Left limit of Jack: " << xrange + xinit << endl;
+clog << "Could not fade music. Probably no music playing/already faded." << endl;
 ```  
