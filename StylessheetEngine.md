@@ -34,12 +34,7 @@
 
 **Example:**
 ```c++
-if (moveDirection % 2 == 0 && movesLeft > 0) {  
-	frame++;  
-	if (frame > 3) {  
-		frame = 1;  
-	}  
-}  
+x = (object->w() - m_box.w()) / 2 + object->x();
 ```  
 
 * Before `{` and after `}` are obligatory a addiction of 1 space.  
@@ -48,13 +43,14 @@ if (moveDirection % 2 == 0 && movesLeft > 0) {
 
 **Examples:**
 ```c++
-if (enemy != NULL) {  
-	...  
+if (m_mix_music != nullptr) {
+    Mix_FreeMusic(m_mix_music);
 }
 ```  
 ```c++
-for (int i = 0; i < MAX_PLAYING_SOUNDS; i++) {
-	playing[i].active = 0;
+while (times_to_close > 0) {
+    Mix_CloseAudio();
+    times_to_close--;
 }
 ```  
 
@@ -62,13 +58,12 @@ for (int i = 0; i < MAX_PLAYING_SOUNDS; i++) {
 
 **Examples:**
 ```c++
-void SDLUtil::applySurface(int x, int y, SDL_Surface * source, 
-						   SDL_Surface * destination, SDL_Rect * clip) {  
-	...  
+void draw(double x, double y) {
+	...
 }
 ```  
 ```c++
-bool isGameFinished() {
+double w() const {
 	...
 }
 ```  
@@ -81,12 +76,12 @@ bool isGameFinished() {
 
 **Example:**
 ```c++
-void setPosition(int x, int y) {
-	...
+double w() const {
+    ...
 }
 
-int getSpeed() {
-	...
+double h() const {
+    ...
 }
 ```  
 
@@ -94,34 +89,22 @@ int getSpeed() {
 
 **Examples:**
 ```c++
-#include "SDL/SDL_ttf.h"
-#include "scorescreen.h"
-#include <stdio.h>
+#ifndef AUDIOMANAGER_H
+#define AUDIOMANAGER_H
 
-#define MAX_PLAYING_SOUNDS 10
-```  
-```c++
-#ifndef GAME_H_
-#define GAME_H_
-
-#include <sdlutil.h>
-#include <SDL/SDL.h>
+#include <string>
 ```  
 
 * After blocks with defined action is needed a blank space.  
 
 **Example:**
 ```c++
-void Game::shutdown() {
-    SDL_LockAudio();
-    free(initScreenSound.samples);
-    free(level1Sound.samples);
-    free(level2Sound.samples);
-    free(level3Sound.samples);
-    SDL_UnlockAudio();
+void Canvas::clear(const Color& color) {
+    if (color != m_color) {
+        set_color(color);
+    }
 
-    closeGUI();
-    return;
+    SDL_RenderClear(m_renderer);
 }
 ```  
 
@@ -129,27 +112,27 @@ void Game::shutdown() {
 
 **Example:**
 ```c++
-bool quitGame;
-bool gameWon;
+Canvas * canvas;
 
-int linesDeleted;
-int maxLevelLines;
-int actualLevel;
+Camera * camera;
+
+AudioManagerMusic * music;
+AudioManagerSfx * sfx;
+
+string m_settings_path;
 ```  
 
 * Is needed a blank space after declaration of methods and functions with different types and functional similarities on '.h' file.  
 
 **Example:**
 ```c++
-void initGUI();
-void closeGUI();
+Point center() const;
 
-void pausingLevel();
-void pauseScreenDraw();
-void pauseScreenLoop();
+double radius() const;
 
-bool isGameFinished();
-bool isLevelFinished();
+void set_center(const Point & center);
+void set_radius(double radius);
+void set(const Point & center, double radius);
 ```  
 
 <a name="headComments"></a>
@@ -161,8 +144,8 @@ bool isLevelFinished();
 
 **Example:**
 ```c++
-// Looking for the first box before Jack
-for (int i = jackPosX; i >= 0; i--) {
+// Looking for sounds that playing
+for (int i = SOUND_ACTIVITY; i >= 0; i--) {
 	...
 }
 ```  
@@ -188,8 +171,8 @@ static const int LEVEL_WIDTH = 854;		// Size of width screen that will show the
 
 **Example:**
 ```c++
-if (level != NULL) {
-	SDL_FreeSurface(level);
+if (m_texture) {
+    SDL_DestroyTexture(m_texture);
 } else {
 	// Nothing to do
 }
@@ -283,40 +266,42 @@ void accelerate() {
 
 **Examples:**
 ```c++
-Game game;
+Button button;
+Environment * environment;
 ```  
 ```c++
-int boxMobileBeforeJack;
+double xAxis;
+double yAxis;
 ```  
 
 * The name of constants or `#define`, will composed with all letters in upper case and will be separeted by `_` between words. SNAKE_CASE.  
 
 **Examples:**
 ```c++
-#define SCORESCREEN_H
+#define SOUND_ACTIVITY
 ```  
 ```c++
-static const int SCORE_X_OFFSET = 506;
+static Color WHITE;
 ```  
 
 * The simbol `*` use for pointer, is obligatory need blank spaces around.  
 
 **Wrong Example:**
 ```c++
-SDL_Surface* loadedImage = NULL;
-SDL_Surface *loadedImage = NULL;
+Level *level;
+Level* level;
 ```  
 
 **Right Example:**
 ```c++
-SDL_Surface * loadedImage = NULL;
+Level * level;
 ```  
 
 * If necessary the inicialization of attributes, are allowed the inicialization with creation of attribute.  
 
 **Example:**
 ```c++
-int quantidadeDeCaixas = 0;
+Environment * env = Environment::get_instance();
 ```  
     
 <a name="headClass"></a>
@@ -330,12 +315,12 @@ int quantidadeDeCaixas = 0;
 
 **Examples:**
 ```c++
-class Jack : public GameObject {
+class Camera : public Object {
 	...  
 }
 ```
 ```c++
-class OptionsScreen : public GameObject {
+class Game : public Listener {
 	...
 }
 ```
@@ -349,12 +334,12 @@ class OptionsScreen : public GameObject {
 
 **Examples:**
 ```c++
-void DrawSelf(SDL_Surface * surface) {
+Canvas(SDL_Renderer * renderer, int w, int h) {
 	...
 }
 ```
 ```c++
-void load(const string & name) {
+void update(unsigned long elapsed) {
 	...
 }
 ```  
@@ -363,8 +348,8 @@ void load(const string & name) {
 
 **Examples:**
 ```c++
-static void applySurface(int x, int y, SDL_Surface * source, 
-						 SDL_Surface * destination, SDL_Rect * clip = NULL) {
+Animation(const string & image, double x, double y, double w, double h, int frames, 
+		  unsigned long speed_in_ms, bool loop = false) {
     ...
 }
 ```  
@@ -382,18 +367,12 @@ name of them will be given by `result_SDL_Function` and with startup required.
 **Examples:**
 ```c++
 int result_SDL_Init = 0;
-result_SDL_Init = SDL_Init(SDL_INIT_EVERYTHING);
+result_SDL_Init = SDL_Init(SDL_INIT_VIDEO);
 assert(result_SDL_Init >= 0 && "Problem to init SDL. Impossible play the game.");
 ```  
 ```c++
-int result_SDL_BlitSurface = SDL_BlitSurface(source, clip, destination, &offset);
-assert(result_SDL_BlitSurface >= 0 && "Error performing the blit");
-```  
-```c++
-this->screen = SDL_SetVideoMode(SCREEN_WIDTH, SCREEN_HEIGHT, SCREEN_BPP, 
-								SDL_HWSURFACE | SDL_DOUBLEBUF);
-assert(this->screen != NULL && "Problem to set a video mode. Can't show the 
-								screen of the game.");
+assert(percent >= 0   && "Percent of sound must be >= 0");
+assert(percent <= 100 && "Percent of sound must be <= 100");
 ```  
 
 <a name="headExceptions"></a>
@@ -406,7 +385,7 @@ the type of exception.
 
 **Example:**
 ```c++
-void drawSelf(SDL_Surface * surface) throw (Exception) {
+SoundEffect * SoundEffect::from_file(const string& path) throw (Exception) {
 	...
 }
 ```  
@@ -418,9 +397,10 @@ errors outputs.
 **Example:**
 ```c++
 try {
-	score->drawSelf(this->screen);
+	from_file('ex.wav');
 } catch (Exception error) {
-	cerr << error.message() << endl;
+	ceer << "Failed to play sound effect for any channel (" << k_played_channel <<
+			"). " << Mix_GetError() << endl;
 }
 
 ```  
@@ -433,5 +413,5 @@ try {
 
 **Example:**
 ```c++
-clog << "Left limit of Jack: " << xrange + xinit << endl;
+clog << "Could not fade music. Probably no music playing/already faded." << endl;
 ```  
