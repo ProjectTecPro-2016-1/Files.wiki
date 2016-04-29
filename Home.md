@@ -13,13 +13,13 @@ Engine IJE -> [link repository original GITHUB](https://github.com/fgagamedev/IJ
 
 
 ### STYLESSHEET:
-[This link to STYLESSHEET of Jack the Janitor](https://github.com/ProjectTecPro-2016-1/Files/wiki/StylessheetJack)  
-[This link to STYLESSHEET of Engine](https://github.com/ProjectTecPro-2016-1/Files/wiki/StylessheetEngine)  
+[Link to Jack the Janitor Stylessheet](https://github.com/ProjectTecPro-2016-1/Files/wiki/StylessheetJack)  
+[Link to Engine Stylessheet](https://github.com/ProjectTecPro-2016-1/Files/wiki/StylessheetEngine)  
 
 ### DESCRIPTION CLASSES:
-[This link to DESCRIPTION CLASSES of Jack the Janitor](https://github.com/ProjectTecPro-2016-1/Files/wiki/ClassesJack)  
-[This link to DESCRIPTION CLASSES of Engine](https://github.com/ProjectTecPro-2016-1/Files/wiki/ClassesEngine)  
+[Link to Jack the Janitor Classes](https://github.com/ProjectTecPro-2016-1/Files/wiki/ClassesJack)  
+[Link to Engine Classes](https://github.com/ProjectTecPro-2016-1/Files/wiki/ClassesEngine)  
 
 ### TASKS OF PROGRAMMING:
-[This link to TASKS of Jack the Janitor](https://github.com/ProjectTecPro-2016-1/Files/wiki/activityWorksJack.md)  
-[This link to TASKS of Engine](https://github.com/ProjectTecPro-2016-1/Files/wiki/activityWorksEngine.md) 
+[Link to Jack the Janitor Tasks](https://github.com/ProjectTecPro-2016-1/Files/wiki/activityWorksJack)  
+[Link to Engine Tasks](https://github.com/ProjectTecPro-2016-1/Files/wiki/activityWorksEngine) 

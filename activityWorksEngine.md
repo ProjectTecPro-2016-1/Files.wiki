@@ -6,151 +6,151 @@
 
 ### Attributes and function list:  
 
-	Animation.md  
-	AudioManager.md  
-	AudioManagerWrapper.md  
-	Bitmap.md  
-	Button.md  
-	Camera.md  
-	Canvas.md  
-	Circle.md  
-	Color.md  
-	Environment.md  
-	EventsManager.md  
-	Font.md  
-	FrontEnd.md  
-	Game.md  
-	Imagem.md  
-	JoyStickEvent.md  
-	KeyboardEvent.md  
-	Level.md  
-	Line.md  
-	Listener.md  
-	MouseButtonEvent.md  
-	MouseMotionEvent.md  
-	Music.md  
-	Object.md  
-	Point.md  
-	Rect.md  
-	ResourcesManager.md  
-	Settings.md  
-	SoundEffect.md  
-	Sprite.md  
-	SystemEvent.md  
-	Text.md  
-	Texture.md  
-	Video.md  
+Animation  
+AudioManager  
+AudioManagerWrapper  
+Bitmap  
+Button  
+Camera  
+Canvas  
+Circle  
+Color  
+Environment  
+EventsManager  
+Font  
+FrontEnd  
+Game  
+Imagem  
+JoyStickEvent  
+KeyboardEvent  
+Level  
+Line  
+Listener  
+MouseButtonEvent  
+MouseMotionEvent  
+Music  
+Object  
+Point  
+Rect  
+ResourcesManager  
+Settings  
+SoundEffect  
+Sprite  
+SystemEvent  
+Text  
+Texture  
+Video  
 
 
 ### Asserts:  
 
-	Animation.md  
-	AudioManager.md  
-	AudioManagerWrapper.md  
-	Bitmap.md  
-	Button.md  
-	Camera.md  
-	Canvas.md  
-	Circle.md  
-	Color.md  
-	Environment.md  
-	EventsManager.md  
-	Font.md  
-	FrontEnd.md  
-	Game.md  
-	Imagem.md  
-	JoyStickEvent.md  
-	KeyboardEvent.md  
-	Level.md  
-	Line.md  
-	Listener.md  
-	MouseButtonEvent.md  
-	MouseMotionEvent.md  
-	Music.md  
-	Object.md  
-	Point.md  
-	Rect.md  
-	ResourcesManager.md  
-	Settings.md  
-	SoundEffect.md  
-	Sprite.md  
-	SystemEvent.md  
-	Text.md  
-	Texture.md  
-	Video.md  
+Animation  
+AudioManager  
+AudioManagerWrapper  
+Bitmap  
+Button  
+Camera  
+Canvas  
+Circle  
+Color  
+Environment  
+EventsManager  
+Font  
+FrontEnd  
+Game  
+Imagem  
+JoyStickEvent  
+KeyboardEvent  
+Level  
+Line  
+Listener  
+MouseButtonEvent  
+MouseMotionEvent  
+Music  
+Object  
+Point  
+Rect  
+ResourcesManager  
+Settings  
+SoundEffect  
+Sprite  
+SystemEvent  
+Text  
+Texture  
+Video  
 
 
 ### Descomplication and Default behavior:  
 
-	Animation.md  
-	AudioManager.md  
-	AudioManagerWrapper.md  
-	Bitmap.md  
-	Button.md  
-	Camera.md  
-	Canvas.md  
-	Circle.md  
-	Color.md  
-	Environment.md  
-	EventsManager.md  
-	Font.md  
-	FrontEnd.md  
-	Game.md  
-	Imagem.md  
-	JoyStickEvent.md  
-	KeyboardEvent.md  
-	Level.md  
-	Line.md  
-	Listener.md  
-	MouseButtonEvent.md  
-	MouseMotionEvent.md  
-	Music.md  
-	Object.md  
-	Point.md  
-	Rect.md  
-	ResourcesManager.md  
-	Settings.md  
-	SoundEffect.md  
-	Sprite.md  
-	SystemEvent.md  
-	Text.md  
-	Texture.md  
-	Video.md  
+Animation  
+AudioManager  
+AudioManagerWrapper  
+Bitmap  
+Button  
+Camera  
+Canvas  
+Circle  
+Color  
+Environment  
+EventsManager  
+Font  
+FrontEnd  
+Game  
+Imagem  
+JoyStickEvent  
+KeyboardEvent  
+Level  
+Line  
+Listener  
+MouseButtonEvent  
+MouseMotionEvent  
+Music  
+Object  
+Point  
+Rect  
+ResourcesManager  
+Settings  
+SoundEffect  
+Sprite  
+SystemEvent  
+Text  
+Texture  
+Video  
 
 
 ### Comments, code self-explanatory and API:  
 
-	Animation.md  
-	AudioManager.md  
-	AudioManagerWrapper.md  
-	Bitmap.md  
-	Button.md  
-	Camera.md  
-	Canvas.md  
-	Circle.md  
-	Color.md  
-	Environment.md  
-	EventsManager.md  
-	Font.md  
-	FrontEnd.md  
-	Game.md  
-	Imagem.md  
-	JoyStickEvent.md  
-	KeyboardEvent.md  
-	Level.md  
-	Line.md  
-	Listener.md  
-	MouseButtonEvent.md  
-	MouseMotionEvent.md  
-	Music.md  
-	Object.md  
-	Point.md  
-	Rect.md  
-	ResourcesManager.md  
-	Settings.md  
-	SoundEffect.md  
-	Sprite.md  
-	SystemEvent.md  
-	Text.md  
-	Texture.md  
-	Video.md  
+Animation  
+AudioManager  
+AudioManagerWrapper  
+Bitmap  
+Button  
+Camera  
+Canvas  
+Circle  
+Color  
+Environment  
+EventsManager  
+Font  
+FrontEnd  
+Game  
+Imagem  
+JoyStickEvent  
+KeyboardEvent  
+Level  
+Line  
+Listener  
+MouseButtonEvent  
+MouseMotionEvent  
+Music  
+Object  
+Point  
+Rect  
+ResourcesManager  
+Settings  
+SoundEffect  
+Sprite  
+SystemEvent  
+Text  
+Texture  
+Video  
