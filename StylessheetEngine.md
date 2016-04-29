@@ -266,10 +266,12 @@ void accelerate() {
 
 **Examples:**
 ```c++
-Game game;
+Button button;
+Environment * environment;
 ```  
 ```c++
-int boxMobileBeforeJack;
+double xAxis;
+double yAxis;
 ```  
 
 * The name of constants or `#define`, will composed with all letters in upper case and will be separeted by `_` between words. SNAKE_CASE.  
@@ -279,27 +281,27 @@ int boxMobileBeforeJack;
 #define SOUND_ACTIVITY
 ```  
 ```c++
-static const int SCORE_X_OFFSET = 506;
+static Color WHITE;
 ```  
 
 * The simbol `*` use for pointer, is obligatory need blank spaces around.  
 
 **Wrong Example:**
 ```c++
-SDL_Surface* loadedImage = NULL;
-SDL_Surface *loadedImage = NULL;
+Level *level;
+Level* level;
 ```  
 
 **Right Example:**
 ```c++
-SDL_Surface * loadedImage = NULL;
+Level * level;
 ```  
 
 * If necessary the inicialization of attributes, are allowed the inicialization with creation of attribute.  
 
 **Example:**
 ```c++
-int quantidadeDeCaixas = 0;
+Environment * env = Environment::get_instance();
 ```  
     
 <a name="headClass"></a>
@@ -313,12 +315,12 @@ int quantidadeDeCaixas = 0;
 
 **Examples:**
 ```c++
-class Jack : public GameObject {
+class Camera : public Object {
 	...  
 }
 ```
 ```c++
-class OptionsScreen : public GameObject {
+class Game : public Listener {
 	...
 }
 ```
