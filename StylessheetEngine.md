@@ -332,12 +332,12 @@ class OptionsScreen : public GameObject {
 
 **Examples:**
 ```c++
-void DrawSelf(SDL_Surface * surface) {
+Canvas(SDL_Renderer * renderer, int w, int h) {
 	...
 }
 ```
 ```c++
-void load(const string & name) {
+void update(unsigned long elapsed) {
 	...
 }
 ```  
@@ -346,8 +346,8 @@ void load(const string & name) {
 
 **Examples:**
 ```c++
-static void applySurface(int x, int y, SDL_Surface * source, 
-						 SDL_Surface * destination, SDL_Rect * clip = NULL) {
+Animation(const string & image, double x, double y, double w, double h, int frames, 
+		  unsigned long speed_in_ms, bool loop = false) {
     ...
 }
 ```  
