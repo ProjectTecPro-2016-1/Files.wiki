@@ -51,10 +51,10 @@ Timer 			-> Cafeina -> OK
 
 ### Descomplication and Default behavior:  
 
-Box 			-> Cafeina -> OK -> Cecilia (Default behavior) -> OK  
-Enemy 			-> Cafeina -> OK -> Cecilia (Default behavior) -> OK  
-Game 			-> Guilherme -> OK  
-GameObject 		-> Cafeina -> OK -> Cecilia (Default behavior) -> OK  
+Box 			-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
+Enemy 			-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
+Game 			-> Guilherme -> OK
+GameObject 		-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
 GameOverScreen 	->  
 InitScreen 		->  
 Jack 			-> Cafeina -> OK  
@@ -64,8 +64,8 @@ OptionsScreen 	->
 PauseScreen 	->  
 RawImage 		-> Cecilia (Default behavior) -> OK  
 Resource 		-> Cafeina -> OK  
-ResoucesManager -> Cafeina -> OK -> Cecilia (Default behavior) -> OK  
-SDLUtil 		-> Cafeina -> OK -> Cecilia (Default behavior) -> OK  
+ResoucesManager	-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
+SDLUtil.md 		-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
 ScoreScreen 	->  
 Timer 			-> Cafeina -> OK  
 
