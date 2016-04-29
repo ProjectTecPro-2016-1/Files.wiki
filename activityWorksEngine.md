@@ -4,6 +4,8 @@
 
 ### Stile and Desing:  
 
+OK  
+
 ### Attributes and function list:  
 
 Animation  

@@ -37,11 +37,11 @@ GameObject 		-> Cafeina -> OK
 GameOverScreen 	-> Carol -> OK  
 InitScreen 		-> Carol -> OK   
 Jack 			-> Cafeina -> OK  
-Label 			->  
-Level 			->  
+Label 			-> Cecília -> OK  
+Level 			-> Cecíclia -> OK  
 OptionsScreen 	-> Carol -> OK   
 PauseScreen 	-> Carol -> OK  
-RawImage 		->  
+RawImage 		-> Cecícila -> OK  
 Resource 		-> Cafeina -> OK  
 ResoucesManager -> Cafeina -> OK  
 SDLUtil 		-> Cafeina -> OK  
@@ -51,22 +51,22 @@ Timer 			-> Cafeina -> OK
 
 ### Descomplication and Default behavior:  
 
-Box 			-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
-Enemy 			-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
-Game 			-> Guilherme -> OK
-GameObject 		-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
-GameOverScreen 	-> Carol (Default behavior) -> OK
-InitScreen 		-> Carol (Default behavior) -> OK 
+Box 			-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK  
+Enemy 			-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK  
+Game 			-> Guilherme -> OK  
+GameObject 		-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK  
+GameOverScreen 	-> Carol (Default behavior) -> OK  
+InitScreen 		-> Carol (Default behavior) -> OK  
 Jack 			-> Cafeina -> OK  
 Label 			-> Cecilia (Default behavior) -> OK  
 Level 			-> Cecilia (Default behavior) -> OK  
-OptionsScreen 	-> Carol (Default behavior) -> OK
-PauseScreen 	-> Carol (Default behavior) -> OK 
+OptionsScreen 	-> Carol (Default behavior) -> OK  
+PauseScreen 	-> Carol (Default behavior) -> OK  
 RawImage 		-> Cecilia (Default behavior) -> OK  
 Resource 		-> Cafeina -> OK  
-ResoucesManager	-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
-SDLUtil.md 		-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK
-ScoreScreen 	-> Carol (Default behavior) -> OK
+ResoucesManager	-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK  
+SDLUtil.md 		-> Cafeina -> OK -> Cecilia and Cafeina (Default behavior) -> OK  
+ScoreScreen 	-> Carol (Default behavior) -> OK  
 Timer 			-> Cafeina -> OK  
 
 
