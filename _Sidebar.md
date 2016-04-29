@@ -14,6 +14,8 @@
 
 **Description Classes Jack**  
 
+* [Classes](https://github.com/ProjectTecPro-2016-1/Files/wiki/ClassesJack)  
+
 * [Box](https://github.com/ProjectTecPro-2016-1/Files/wiki/Box)  
 * [Enemy](https://github.com/ProjectTecPro-2016-1/Files/wiki/Enemy)  
 * [Game](https://github.com/ProjectTecPro-2016-1/Files/wiki/Game)  
@@ -33,6 +35,8 @@
 * [Timer](https://github.com/ProjectTecPro-2016-1/Files/wiki/Timer)  
 
 **Description Classes Engine**  
+
+* [Classes](https://github.com/ProjectTecPro-2016-1/Files/wiki/ClassesEngine)  
 
 * [Animation](https://github.com/ProjectTecPro-2016-1/Files/wiki/Animation)
 * [AudioManager](https://github.com/ProjectTecPro-2016-1/Files/wiki/AudioManager)
