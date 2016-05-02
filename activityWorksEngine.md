@@ -84,15 +84,15 @@ Video
 
 ### Descomplication and Default behavior:  
 
-Animation  
-AudioManager  
-AudioManagerWrapper  
-Bitmap  
-Button  
-Camera  
-Canvas  
-Circle  
-Color  
+Animation		-> Cecilia (Default behavior) -> OK  
+AudioManager		-> Cecilia (Default behavior) -> OK  
+AudioManagerWrapper	-> Cecilia (Default behavior) -> OK  
+Bitmap			-> Cecilia (Default behavior) -> OK  
+Button			-> Cecilia (Default behavior) -> OK  
+Camera			-> Cecilia (Default behavior) -> OK  
+Canvas			-> Cecilia (Default behavior) -> OK  
+Circle			-> Cecilia (Default behavior) -> OK  
+Color			-> Cecilia (Default behavior) -> OK  
 Environment  
 EventsManager  
 Font  
