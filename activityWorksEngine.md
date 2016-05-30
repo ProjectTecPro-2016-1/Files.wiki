@@ -8,15 +8,15 @@ OK
 
 ### Attributes and function list:  
 
-Animation  
-AudioManager  
-AudioManagerWrapper  
-Bitmap  
-Button  
-Camera  
-Canvas  
-Circle  
-Color  
+Animation		-> Cecilia -> OK  
+AudioManager		-> Cecilia -> OK  
+AudioManagerWrapper	-> Cecilia -> OK  
+Bitmap			-> Cecilia -> OK  
+Button			-> Cecilia -> OK  
+Camera			-> Cecilia -> OK  
+Canvas			-> Cecilia -> OK  
+Circle			-> Cecilia -> OK  
+Color			-> Cecilia -> OK  
 Environment  
 EventsManager  
 Font  
